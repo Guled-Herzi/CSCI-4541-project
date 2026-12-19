@@ -1,0 +1,75 @@
+{
+  "baseline": "wait-5",
+  "comparisons": [
+    {
+      "group": "context-original",
+      "name": "context-w1-t0.5",
+      "bleu_delta": -6.515104851684107,
+      "al_reduction": 0.43547138497761106,
+      "meets_target": false
+    },
+    {
+      "group": "context-threshold",
+      "name": "context-w1-t0.8",
+      "bleu_delta": 0.254156372369998,
+      "al_reduction": -0.714380476931169,
+      "meets_target": false
+    },
+    {
+      "group": "context-joint",
+      "name": "context-w1.5-t0.8",
+      "bleu_delta": -0.24851351453891368,
+      "al_reduction": -0.4692891579815355,
+      "meets_target": false
+    },
+    {
+      "group": "hybrid-original",
+      "name": "hybrid-w1-t0.5",
+      "bleu_delta": -5.9986192922862,
+      "al_reduction": 0.4288941738751548,
+      "meets_target": false
+    },
+    {
+      "group": "hybrid-threshold",
+      "name": "hybrid-w1-t0.8",
+      "bleu_delta": -0.13355637252005437,
+      "al_reduction": -0.36532745897056507,
+      "meets_target": false
+    },
+    {
+      "group": "hybrid-joint",
+      "name": "hybrid-w1.5-t0.8",
+      "bleu_delta": -2.462546802430005,
+      "al_reduction": 0.0626237280831976,
+      "meets_target": false
+    },
+    {
+      "group": "context-matched-boundary",
+      "name": "context-w1-t0.727273-matched",
+      "bleu_delta": -0.7282821995885627,
+      "al_reduction": -0.45021217375065903,
+      "meets_target": false
+    },
+    {
+      "group": "hybrid-matched-boundary",
+      "name": "hybrid-w1-t0.727273-matched",
+      "bleu_delta": -1.4171689022973553,
+      "al_reduction": -0.07131461303945863,
+      "meets_target": false
+    }
+  ],
+  "weighted_vs_analytic_controls": {
+    "context": {
+      "weighted": "context-w1.5-t0.8",
+      "control": "context-w1-t0.727273-matched",
+      "bleu_delta": 0.479768685049649,
+      "al_reduction": -0.013154615977011064
+    },
+    "hybrid": {
+      "weighted": "hybrid-w1.5-t0.8",
+      "control": "hybrid-w1-t0.727273-matched",
+      "bleu_delta": -1.0453779001326495,
+      "al_reduction": 0.12502241591072472
+    }
+  }
+}

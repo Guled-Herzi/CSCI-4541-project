@@ -1,0 +1,46 @@
+{
+  "patterns_with_both_labels": 346,
+  "states_in_conflicting_patterns": 3917,
+  "examples": [
+    {
+      "source": "-",
+      "target": "",
+      "counts": {
+        "WRITE": 318,
+        "READ": 14
+      }
+    },
+    {
+      "source": "The",
+      "target": "",
+      "counts": {
+        "WRITE": 35,
+        "READ": 285
+      }
+    },
+    {
+      "source": "-",
+      "target": "-",
+      "counts": {
+        "READ": 285,
+        "WRITE": 33
+      }
+    },
+    {
+      "source": "You",
+      "target": "",
+      "counts": {
+        "READ": 154,
+        "WRITE": 4
+      }
+    },
+    {
+      "source": "We",
+      "target": "",
+      "counts": {
+        "READ": 82,
+        "WRITE": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "hashes": {
+    "train": "385ce77b27871f1a5033b145723215d826499c8c57fd084683c8a472d0dd9981",
+    "validation": "d0f35ff4f953efa6015c01383591e7591fd1a865cf8425253be95ceb8b03333c"
+  },
+  "dataset": {
+    "dataset": "Helsinki-NLP/opus-100",
+    "revision": "805090dc28bf78897da9641cdf08b61287580df9",
+    "sizes": {
+      "test": 1000,
+      "validation": 50,
+      "train": 1000
+    },
+    "seed": 42,
+    "skip_test": 100
+  },
+  "seed": 42,
+  "epochs": 3,
+  "batch": 8,
+  "lr": 2e-05,
+  "length": 128,
+  "weights": [
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    5.0
+  ],
+  "thresholds": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    0.98,
+    0.99
+  ]
+}
