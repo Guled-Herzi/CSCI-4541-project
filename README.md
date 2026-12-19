@@ -1,4 +1,6 @@
-English-to-Spanish streaming translation with learned READ/WRITE policies.
+
+Learning when to translate 
+By: Guled Herzi, Yahye Abdukadir, Abdirahman Hassan, and Ishak Hussein
 
 How to run it
 
