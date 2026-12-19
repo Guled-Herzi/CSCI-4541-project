@@ -1,0 +1,21 @@
+{
+  "timestamp": 1797209634.7602854,
+  "rule": "p = q / (w - (w-1)*q)",
+  "source": "Frozen validation choices only; no test outcomes used",
+  "controls": {
+    "context": {
+      "name": "context-w1-t0.727273-matched",
+      "family": "context",
+      "weight": 1.0,
+      "threshold": 0.7272727272727273,
+      "weighted_choice": "context-w1.5-t0.8"
+    },
+    "hybrid": {
+      "name": "hybrid-w1-t0.727273-matched",
+      "family": "hybrid",
+      "weight": 1.0,
+      "threshold": 0.7272727272727273,
+      "weighted_choice": "hybrid-w1.5-t0.8"
+    }
+  }
+}

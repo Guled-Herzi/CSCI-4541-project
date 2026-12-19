@@ -1,0 +1,75 @@
+{
+  "baseline": "wait-5",
+  "comparisons": [
+    {
+      "group": "context-original",
+      "name": "context-w1-t0.5",
+      "bleu_delta": -4.767334210076122,
+      "al_reduction": 0.3452073750187651,
+      "meets_target": false
+    },
+    {
+      "group": "context-threshold",
+      "name": "context-w1-t0.8",
+      "bleu_delta": 0.3818083973177835,
+      "al_reduction": -0.5644436455824688,
+      "meets_target": false
+    },
+    {
+      "group": "context-joint",
+      "name": "context-w3-t0.9",
+      "bleu_delta": -0.21153561346803684,
+      "al_reduction": -0.3229458592560286,
+      "meets_target": false
+    },
+    {
+      "group": "hybrid-original",
+      "name": "hybrid-w1-t0.5",
+      "bleu_delta": -7.775675545282795,
+      "al_reduction": 0.4224635615822486,
+      "meets_target": false
+    },
+    {
+      "group": "hybrid-threshold",
+      "name": "hybrid-w1-t0.9",
+      "bleu_delta": 0.8479522880719159,
+      "al_reduction": -0.7682891383560535,
+      "meets_target": false
+    },
+    {
+      "group": "hybrid-joint",
+      "name": "hybrid-w2-t0.9",
+      "bleu_delta": -0.45871167450521,
+      "al_reduction": -0.37525280445260156,
+      "meets_target": false
+    },
+    {
+      "group": "context-matched-boundary",
+      "name": "context-w1-t0.75-matched",
+      "bleu_delta": -0.5357041085356897,
+      "al_reduction": -0.3923909003224664,
+      "meets_target": false
+    },
+    {
+      "group": "hybrid-matched-boundary",
+      "name": "hybrid-w1-t0.818182-matched",
+      "bleu_delta": -0.1882499046576669,
+      "al_reduction": -0.3884327738111879,
+      "meets_target": false
+    }
+  ],
+  "weighted_vs_analytic_controls": {
+    "context": {
+      "weighted": "context-w3-t0.9",
+      "control": "context-w1-t0.75-matched",
+      "bleu_delta": 0.3241684950676529,
+      "al_reduction": 0.04987467316136207
+    },
+    "hybrid": {
+      "weighted": "hybrid-w2-t0.9",
+      "control": "hybrid-w1-t0.818182-matched",
+      "bleu_delta": -0.2704617698475431,
+      "al_reduction": 0.009492695366451143
+    }
+  }
+}
