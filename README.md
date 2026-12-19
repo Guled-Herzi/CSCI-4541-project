@@ -1,5 +1,6 @@
-Learning When to Translate
-by Guled Herzi, Yahye Abdukadir, Abdirahman Hassan, and Ishak Hussein
+##**Learning When to Translate**
+
+### by Guled Herzi, Yahye Abdukadir, Abdirahman Hassan, and Ishak Hussein
  
 Can a translator start earlier without losing accuracy? We simulated English-to-Spanish translation one word at a time. A classifier decides whether to READ another English word or WRITE the next Spanish token using a frozen OPUS-MT translator.
 
