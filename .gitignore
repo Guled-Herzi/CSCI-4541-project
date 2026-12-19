@@ -1,0 +1,14 @@
+.venv/
+venv/
+.cache/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+cloud-transfer/
+.github/modernize/
+simultaneous_translation/results/
+*.pt
+*.joblib

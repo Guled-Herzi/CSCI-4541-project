@@ -1,0 +1,8 @@
+[
+  ["ambiguity", "She approached the bank to deposit cash.", "She approached the bank to cross the river."],
+  ["reordering", "They bought a red car.", "They bought a red wool scarf."],
+  ["gender", "Our new neighbor is my uncle.", "Our new neighbor is my aunt."],
+  ["idiom", "They called off the wedding.", "They called on the mayor."],
+  ["negation", "I think he can swim.", "I think he can never swim again."],
+  ["dependency", "The key to the cabinets near the windows is missing.", "The key to the cabinets near the windows was missing."]
+]
