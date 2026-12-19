@@ -1,4 +1,4 @@
-**##Learning When to Translate**
+## Learning When to Translate
 
 ### by Guled Herzi, Yahye Abdukadir, Abdirahman Hassan, and Ishak Hussein
  
